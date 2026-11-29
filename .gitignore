@@ -1,0 +1,5 @@
+.env
+node_modules/
+data/messages.json
+data/messages.json.*.tmp
+.DS_Store

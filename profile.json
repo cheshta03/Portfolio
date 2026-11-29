@@ -1,0 +1,124 @@
+{
+  "_note": "SAMPLE CONTENT. Replace everything in this file with your own details. The website, the AI assistant and the fit checker all read from here, so editing this one file updates all three.",
+  "name": "Cheshta Patidar",
+  "pronouns": "he/she",
+  "role": "Java Full-Stack Developer",
+  "tagline": "Java Full Stack from database to Browse",
+  "rotatingLead": "I'm",
+  "rotatingWords": ["Full Stack Developer", "RAG & AI System Builder", "Python & MERN Developer", "FASTAPI & React Engineer"],
+  "intro": "Frontend & MERN Stack Developer who builds clean, responsive, and AI-enhanced web applications. Whether you need a sleek business website, a full-stack e-commerce store, or custom AI features integrated into your platform, I turn complex problems into simple, intuitive user interfaces. Let’s build something great together.",
+  "availability": {
+    "open": true,
+    "text": "Open to full-time roles and freelance projects from January 2027"
+  },
+  "email": "cheshtapatidar9@gmail.com",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/cheshta03" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/cheshta-patidar-994b96282/" }
+  ],
+  "about": [
+    "I am a Full-Stack Developer specializing in the MERN stack, combined with a strong foundation in Generative AI and Machine Learning. Passionate about engineering high-performance web applications.", 
+    "I bridge the gap between traditional software architecture and modern AI capabilities. With hands-on experience building projects across Java, Python, and JavaScript, I focus on writing clean, scalable code and solving complex algorithmic challenges.",
+    "My approach to full-stack development is evolving alongside tech; I leverage Gen AI tools to build intelligent features, optimize development workflows, and ship robust products efficiently."
+    
+  ],
+  "skills": [
+    {
+      "group": "Frontend",
+      "items": ["React", "TypeScript", "JavaScript(ES6+)", "HTML5 and CSS3", "Accessibility", "Vite"]
+    },
+    {
+      "group": "Backend",
+      "items": ["Node.js", "MySQL", "Express.js", "REST APIs", "MongoDB", "Redis", "Authentication"]
+    },
+    {
+      "group": "AI",
+      "items": ["Claude API", "Prompt design", "Retrieval-Augmented Generation(RAG)", "LLM"]
+    },
+    {
+      "group": "Workflow",
+      "items": ["Git", "Docker", "GitHub Actions", "Vitest"]
+    },
+    {
+      "group": "Programming",
+      "items": ["Java", "Python", "Data Structure & Algorithms", "Machine Learning"]
+    }
+  ],
+  "projects": [{
+      "id": "AI Chatbot",
+      "title": "AI Chatbot",
+      "year": "2026",
+      "summary": "I made a AI Chatbot which automatically communicates with user's answer questions and performs tasks without intervation.",
+      "stack": ["RAG", "Node.js", "MongoDB", "LLM"],
+      "highlights": [
+       "Instant Q&A: Answers recruiter and client questions in real time using my resume, skills, and project history.",
+       "Project Walkthroughs: Explains technical architectures, design choices, and problem-solving approaches on demand.",
+       "24/7 Availability & Contact: Shares my current work availability, directs visitors to key links, and captures inquiries automatically.",
+       "Tech Stack Integration: Built and integrated directly into my frontend using modern AI APIs and custom prompt engineering."
+      ],
+      "links": { "live": "", "repo": "" }
+    },
+    {
+      "id": "visionsense",
+      "title": "VisionSense",
+      "year": "2026",
+      "summary": "VisionSense is a machine learning project that recognizes and classifies human activities from input data using trained models. The system analyzes activity patterns and accurately identifies different human actions.",
+      "stack": ["Python", "TensorFlow", "Numpy", "Keras"],
+      "highlights": [
+       "Practical Use Cases: Designed for automated monitoring, smart navigation, and real-time visual analytics.",
+       "Responsive Frontend: Designed a clean, intuitive user interface for seamless image previews, prompt inputs, and instant streaming responses.",
+       "Visual & Text Understanding: Built an interactive web application that analyzes uploaded images and answers natural-language questions in real time.",
+       "Live Video Processing: Engineered a computer vision pipeline capable of detecting, classifying, and tracking objects in real time from live camera feeds."
+
+      ],
+      "links": { "live": "", "repo": "https://github.com/cheshta03" }
+    },{
+      "id": "megamart",
+      "title": "MegaMart",
+      "year": "2025",
+      "summary": "It is an e-commerce website developed as my mini project that focuses on the online sale of electronic gadgets such as mobiles, laptops, accessories, and smart devices.",
+      "stack": ["React", "HTML5", "CSS3", "JavaScript"],
+      "highlights": [
+       "Responsive Storefront: Built a modern, mobile-friendly e-commerce web application tailored for browsing and purchasing electronic gadgets.",
+       "Product Discovery: Implemented dynamic category filtering, search functionality, and detailed product pages with technical specifications.",
+       "Shopping Cart & Checkout: Developed real-time cart management—allowing users to add items, update quantities, calculate totals, and complete a streamlined checkout flow.",
+       "Multi-Page Navigation: Organized the storefront into dedicated, intuitive views (Home, Products, Product Details, Cart, and Contact) for smooth user journeys."
+      ],
+      "links": { "live": "", "repo": "https://github.com/cheshta03/Ecommercial-Website" }
+    }
+  ],
+  "journey": [
+    {
+      "company": "Freelance",
+      "role": "Full-stack developer",
+      "period": "Jan 2026 to present",
+      "points": [
+        "Lead developer on an AI support assistant used by three customer teams.",
+        "Moved the main web app from JavaScript to TypeScript across about forty screens.",
+        "Cut average API response time by adding caching and better database indexes."
+      ]
+    },
+    {
+      "company": "Fortinet Institute",
+      "role": " Intern",
+      "period": "June 2025 to July 2025",
+      "points": [
+        "Analyzed network traffic and conducted vulnerability assessments to identify and mitigate potential attack vectors.",
+        "Completed foundational Fortinet NSE training covering cryptography, VPNs, intrusion prevention systems (IPS), and Zero Trust security principles."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "B.Tech in Computer Science",
+      "place": "Medicaps University, Indore",
+      "period": "2022 to 2026"
+    }
+  ],
+  "suggestedQuestions": [
+    "What has {name} built with AI?",
+    "Which technologies does {name} use most?",
+    "Is {name} available for work?",
+    "Tell me about the Ledgerly project"
+  ]
+}
